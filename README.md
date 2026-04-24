@@ -1,5 +1,7 @@
 # Pop Color - Pro Edition 🎮
 
+![Pop Color Thumbnail](assets/thumbnail.png)
+
 **Pop Color** is a fun, fast-paced, and educational color-matching game designed for kids and adults alike. Test your reflexes and focus in this vibrant neon world!
 
 ## 🚀 Features
