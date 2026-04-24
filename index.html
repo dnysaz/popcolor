@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pop Color - Pro Edition</title>
+    <link rel="stylesheet" href="style/game.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="landscape">
+    <!-- Custom Cursor -->
+    <div id="custom-cursor">☝️</div>
+
+    <div id="game-container">
+        <div id="bg-timer-layer">
+            <span id="timer-value">0s</span>
+        </div>
+
+        <div id="ui-layer">
+            <div class="corner-ui left">
+                <div class="stat-card target-card">
+                    <span class="label">MISSION</span>
+                    <div id="target-preview"></div>
+                </div>
+            </div>
+
+            <div class="corner-ui right">
+                <div class="stat-card">
+                    <span class="label">SCORE</span>
+                    <span id="score-value">0</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">LIVES</span>
+                    <div id="lives-container">💎💎💎💎💎</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="start-screen" class="overlay">
+            <div class="menu-card guide-card">
+                <h1>Pop <span class="c1">C</span><span class="c2">o</span><span class="c3">l</span><span class="c4">o</span><span class="c5">r</span></h1>
+                <div class="guide-steps">
+                    <div class="step">
+                        <div class="icon">🎯</div>
+                        <p>Click only the target color boxes!</p>
+                    </div>
+                    <div class="step">
+                        <div class="icon">💣</div>
+                        <p>Avoid bombs or lose a diamond!</p>
+                    </div>
+                    <div class="step">
+                        <div class="icon">💎</div>
+                        <p>You have 5 diamonds. Survive as long as you can!</p>
+                    </div>
+                </div>
+                <button id="start-button">START MISSION</button>
+            </div>
+        </div>
+
+        <div id="game-over-screen" class="overlay hidden">
+            <div class="menu-card">
+                <h1 id="game-over-title">GAME OVER</h1>
+                <div class="final-stats">
+                    <div class="stat-item">
+                        <span>Score:</span>
+                        <b id="final-score">0</b>
+                    </div>
+                    <div class="stat-item">
+                        <span>Time:</span>
+                        <b id="final-time">0s</b>
+                    </div>
+                </div>
+                <button id="restart-button">PLAY AGAIN</button>
+            </div>
+        </div>
+
+        <div id="play-area"></div>
+    </div>
+
+    <script src="script/game.js"></script>
+</body>
+</html>
